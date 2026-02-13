@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Valentine For Syaaaa >v<❤️</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="overlay"></div>
+
+<!-- MENU -->
+<div id="menu" class="page active">
+    <h1 class="title">Valentine For Syaaaa >v<❤️ (btw kamuu pakeinn volumee speakerr yahh sambill bacaa inii)</h1>
+    <div class="choices">
+        <button onclick="startMusic(); openPage('p2')">our moment</button>
+        <button onclick="startMusic(); openPage('p3')">A Message For Syaaaa</button>
+        <button onclick="startMusic(); openPage('videoPage')">Behind The Scene</button>
+    </div>
+</div>
+
+<!-- PAGE 2 FOTO -->
+<div id="p2" class="page">
+    <h1 class="title">LIATT DEHH MOMENN MOMENN KITAA >v<</h1>
+    <div class="photo-wall">
+        <img src="a.jpeg">
+        <img src="b.jpeg">
+        <img src="c.jpeg">
+        <img src="d.jpeg">
+        <img src="e.jpeg">
+    </div>
+    <button class="back" onclick="goBack()">Back</button>
+</div>
+
+<!-- PAGE 3 PUISI -->
+<div id="p3" class="page">
+    <h1 class="title">Pesann buatt Syaaa</h1>
+    <p class="content">Babyy, maacii yahh udaa mww barengg akuu, akuu ngerasaa sayangg bangett samaa babyy, kitaa udaa pdkt darii tanggal 26 oktober 2025, dan dari awal aku deket sama babyy aku benerr benerr ngerasaa babyy bakall jadii pilihann terbaikk akuu. Humm cemogaa kitaaa bisaaa barengg teruss celamanyaa yahhh babyyy, akuu benerr benerr ga mauu bangett kehilangann babyyy 😖 aku bakall barengg camaa babyy teruss. Kitaa jugaa haruss jadii pasangann yangg baikk tanpa dan hubungann kitaa tidaaaa boleee jadii hubungann yangg toxicc. Menurutt akuu kadangg kalauu babyyy marahh samaa akuu ituu hal yangg wajarr, tapii kitaa tidaaaaaa boleee marahann lamaa bangett yahh apaa lagii kalauu sampaii lost contact. Babyyy nantii haruss jadii mamahh yangg baikk buatt anakk anakk kitaa nantii okeyyy? Hummm babyy jugaa tidaaaaaa boleeee dekett camaa cwoo lainn yahhh, babyy udaaa punyaa akuu jadii tidaaaaaa boleeee friendlyy ke cwoo lainn apaa lagii kalauu sampaii babyy baikinn cumaa karnaa kasiann tidaaaaaa boleeeee yahhh babyyyy. Humm padahall kitaa kenalnyaa belumm lamaa lamaa bangett yahhh babyy tapii kenapaa akuu ngerasaa benerr benerr sayangg bangett yahhh samaa babyyy, kayakk tiapp babyyy bikinn salahh ke akuu tuu pastii akuu kayakk cumaa ambekk bentarann abiss ituu kayakk biasaa lagii, padahall tuu kalauu ke orangg lainn aku tidaaaaaa pernaa sebaikk ituu. Aku benerr benerr falling in love samaa babyyy, babyyy jangann tinggalinn akuu yahhhh plsss :( babyy cudaaa bikinn akuu jadii sampaii se cintaa inii lhoo jadii babyyy haruss janjii yahhh jangann tinggalinn akuu apapunn yangg terjadii😖. Kitaa udaa ngelewatinn banyakk masaa barengg barengg dan akuu mww kitaa selaluu kayakk ginii sampaii kapanpunn ituu kayakk kitaa selesainn semuaa masalahh barengg barengg. Humm akuu jugaa mww sayy sorry karnaa sifatt akuu yangg erlaluu cemburuann inii pastii ngebikinn babyy lumayan risihh yahh, di tambahh lagii sifatt akuu yangg posesiff bangett ke babyy pastii bikinn babyyy tambahh risihh, akuu cumaa sayangg ajaa samaa babyyy dan akuu tiaaaa mww babyyy di ambill camaa cwoo lainn... akuu jugaa mww minta maaff ke babyy karnaa selamaa kitaa dekett inihh akuu seringg bangett bikinn banyakk salahh ke babyy, tapii babyyy tetepp mww barengg aku... aku terharu banget sihh babyy kayakk tetepp mww samaa akuu yangg jelass jelass tidaaa pekaaa dann seringg bangett bikinn masalahh di hubungann kitaa, aku benerr benerr seneng... selamaa barengg babyy akuu benerr benerr selaluu senengg. Aku tidaaa mww ninggalinn babyy... dan akuu tidaaaa mww di tinggall babyy... eumm babyy, akuu sayangg bangett samaa babyyy, maacii yahhh babyy udaa selaluu sabarr ngehadepinn akuu dan babyyy jugaa selaluu bikinn akuu senengg. Eumm ituu perasaann akuu sesungguhnyaa... babyy kebahgiaann aku... dann orang yang palingg aku sayangg... I LOVEEEEE YOUUUU SO MUCHHH BABYYYY🤍. AKUU TIDAAA BAKALL PERNAA BERHENTII BUATT LOAVV LOAVV CAMAA BABYYY.</p>
+    <button class="back" onclick="goBack()">Back</button>
+</div>
+
+<!-- PAGE VIDEO -->
+<div id="videoPage" class="page">
+    <h1 class="title">Behind The Scene</h1>
+    <video id="myVideo" width="100%" controls>
+        <source src="video.mp4" type="video/mp4">
+    </video>
+    <button class="back" onclick="backFromVideo()">Back</button>
+</div>
+
+<!-- PASSWORD PAGE -->
+<div id="passwordPage" class="page">
+    <h1 class="title">Satu lagi (pwnyaa namaa kamuu yaww) 🔒</h1>
+    <div class="password-box">
+        <input type="password" id="password" placeholder="Masukkan password">
+        <button onclick="checkPassword()">Confirm</button>
+    </div>
+    <button class="back" onclick="goBack()">Back</button>
+</div>
+
+<!-- ENDING -->
+<div id="ending" class="page">
+    <h1 class="title">Ending ❤️</h1>
+    <div class="ending-text">
+        ALOOOOOOO BABYYY AKUU YANGG CUTEE
+        eumm sebenernyaa tidaaa adaa yangg spesiall sihh disinii, tapii fun fact akuu benerr benerr sedihh bangett pas bikinn inii buatt babyy
+        karnaa kayakk yangg babyy tww, akuu selaluu mikirinn perasaann babyy dan akuu ovtt bangett kalauu babyy tidaaaa sukaa samaa yangg akuu bikinn inihh...
+        eumm apaa akuu udaa nunjukinn ketulusann cintaa akuu babyy?...
+        eh iyah kamu hari ini sekolah yahh... aku pastii bakall cedihh cekalii nungguinn kamuu sampaii pulangg cekolahh :( 
+        kamuu mangatt yahh belajarnyaa babyyy
+        From: Monn
+        For: Syaa
+        Playlist: - a piece of you
+                  - nothing's gonna change my love for you
+                  - just the way you are
+    </div>
+    <button class="back" onclick="goBack()">Back</button>
+</div>
+
+<!-- AUDIO -->
+<audio id="music"></audio>
+
+<script src="script.js"></script>
+</body>
+</html>
